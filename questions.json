@@ -1,0 +1,967 @@
+[
+  {
+        "question": "What is the capital of France?",
+        "options": ["London", "Berlin", "Paris", "Madrid"],
+        "answer": "Paris"
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "answer": "Mars"
+    },
+    {
+        "question": "What is the largest mammal in the world?",
+        "options": ["Elephant", "Blue Whale", "Giraffe", "Polar Bear"],
+        "answer": "Blue Whale"
+    },
+    {
+        "question": "Which programming language is known as the 'language of the web'?",
+        "options": ["Python", "Java", "JavaScript", "C++"],
+        "answer": "JavaScript"
+    },
+    {
+        "question": "What does HTML stand for?",
+        "options": [
+            "Hyper Text Markup Language",
+            "High Tech Modern Language",
+            "Hyper Transfer Markup Language",
+            "Home Tool Markup Language"
+        ],
+        "answer": "Hyper Text Markup Language"
+    },
+    {
+        "question": "Who wrote 'Romeo and Juliet'?",
+        "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+        "answer": "William Shakespeare"
+    },
+    {
+        "question": "What is the chemical symbol for gold?",
+        "options": ["Go", "Gd", "Au", "Ag"],
+        "answer": "Au"
+    },
+    {
+        "question": "Which country has the largest population in the world?",
+        "options": ["India", "United States", "China", "Russia"],
+        "answer": "China"
+    },
+    {
+        "question": "What is the smallest prime number?",
+        "options": ["0", "1", "2", "3"],
+        "answer": "2"
+    },
+    {
+        "question": "Which ocean is the largest?",
+        "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+        "answer": "Pacific Ocean"
+    },
+    {
+        "question": "What year did World War II end?",
+        "options": ["1943", "1945", "1947", "1950"],
+        "answer": "1945"
+    },
+    {
+        "question": "Which element has the atomic number 1?",
+        "options": ["Helium", "Oxygen", "Hydrogen", "Carbon"],
+        "answer": "Hydrogen"
+    },
+    {
+        "question": "What is the main ingredient in guacamole?",
+        "options": ["Tomato", "Avocado", "Onion", "Pepper"],
+        "answer": "Avocado"
+    },
+    {
+        "question": "Who painted the Mona Lisa?",
+        "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Michelangelo"],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "question": "What is the speed of light in vacuum?",
+        "options": [
+            "299,792,458 m/s",
+            "300,000,000 m/s",
+            "250,000,000 m/s",
+            "350,000,000 m/s"
+        ],
+        "answer": "299,792,458 m/s"
+    },
+    {
+        "question": "Which country is known as the Land of the Rising Sun?",
+        "options": ["China", "South Korea", "Japan", "Thailand"],
+        "answer": "Japan"
+    },
+    {
+        "question": "What is the largest organ in the human body?",
+        "options": ["Liver", "Heart", "Skin", "Brain"],
+        "answer": "Skin"
+    },
+    {
+        "question": "Which planet has the most moons?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "answer": "Saturn"
+    },
+    {
+        "question": "What is the currency of Japan?",
+        "options": ["Yuan", "Won", "Yen", "Ringgit"],
+        "answer": "Yen"
+    },
+    {
+        "question": "Who developed the theory of relativity?",
+        "options": ["Isaac Newton", "Albert Einstein", "Stephen Hawking", "Galileo Galilei"],
+        "answer": "Albert Einstein"
+    },
+    {
+        "question": "What is the hardest natural substance on Earth?",
+        "options": ["Gold", "Iron", "Diamond", "Platinum"],
+        "answer": "Diamond"
+    },
+    {
+        "question": "Which language is spoken in Brazil?",
+        "options": ["Spanish", "Portuguese", "French", "English"],
+        "answer": "Portuguese"
+    },
+    {
+        "question": "What is the largest desert in the world?",
+        "options": ["Gobi Desert", "Sahara Desert", "Arabian Desert", "Antarctic Desert"],
+        "answer": "Antarctic Desert"
+    },
+    {
+        "question": "How many bones are in the human body?",
+        "options": ["196", "206", "216", "226"],
+        "answer": "206"
+    },
+    {
+        "question": "Which gas is most abundant in Earth's atmosphere?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+        "answer": "Nitrogen"
+    },
+    {
+        "question": "What is the capital of Australia?",
+        "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+        "answer": "Canberra"
+    },
+    {
+        "question": "Which year did the Titanic sink?",
+        "options": ["1910", "1912", "1914", "1916"],
+        "answer": "1912"
+    },
+    {
+        "question": "What is the smallest country in the world?",
+        "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+        "answer": "Vatican City"
+    },
+    {
+        "question": "Which animal is known as the 'King of the Jungle'?",
+        "options": ["Tiger", "Elephant", "Lion", "Gorilla"],
+        "answer": "Lion"
+    },
+    {
+        "question": "What is the chemical formula for water?",
+        "options": ["HO", "H2O", "H2O2", "HO2"],
+        "answer": "H2O"
+    },
+    {
+        "question": "Which planet is closest to the Sun?",
+        "options": ["Venus", "Earth", "Mercury", "Mars"],
+        "answer": "Mercury"
+    },
+    {
+        "question": "Who wrote '1984'?",
+        "options": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "H.G. Wells"],
+        "answer": "George Orwell"
+    },
+    {
+        "question": "What is the largest species of shark?",
+        "options": ["Great White Shark", "Tiger Shark", "Whale Shark", "Hammerhead Shark"],
+        "answer": "Whale Shark"
+    },
+    {
+        "question": "Which country invented pizza?",
+        "options": ["United States", "France", "Italy", "Greece"],
+        "answer": "Italy"
+    },
+    {
+        "question": "What is the main component of the Sun?",
+        "options": ["Helium", "Oxygen", "Hydrogen", "Carbon"],
+        "answer": "Hydrogen"
+    },
+    {
+        "question": "How many continents are there?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7"
+    },
+    {
+        "question": "What is the longest river in the world?",
+        "options": ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
+        "answer": "Nile River"
+    },
+    {
+        "question": "Which element has the chemical symbol 'O'?",
+        "options": ["Gold", "Oxygen", "Osmium", "Oganesson"],
+        "answer": "Oxygen"
+    },
+    {
+        "question": "Who discovered penicillin?",
+        "options": ["Marie Curie", "Alexander Fleming", "Louis Pasteur", "Robert Koch"],
+        "answer": "Alexander Fleming"
+    },
+    {
+        "question": "What is the capital of Canada?",
+        "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+        "answer": "Ottawa"
+    },
+    {
+        "question": "Which planet has rings?",
+        "options": ["Jupiter", "Saturn", "Uranus", "All of the above"],
+        "answer": "All of the above"
+    },
+    {
+        "question": "What is the largest bird in the world?",
+        "options": ["Eagle", "Albatross", "Ostrich", "Condor"],
+        "answer": "Ostrich"
+    },
+    {
+        "question": "Which language has the most native speakers?",
+        "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
+        "answer": "Mandarin Chinese"
+    },
+    {
+        "question": "What is the square root of 64?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8"
+    },
+    {
+        "question": "Who is known as the Father of Computers?",
+        "options": ["Bill Gates", "Alan Turing", "Charles Babbage", "Steve Jobs"],
+        "answer": "Charles Babbage"
+    },
+    {
+        "question": "What is the currency of the United Kingdom?",
+        "options": ["Euro", "Dollar", "Pound", "Frank"],
+        "answer": "Pound"
+    },
+    {
+        "question": "Which animal can change its color?",
+        "options": ["Frog", "Chameleon", "Butterfly", "Octopus"],
+        "answer": "Chameleon"
+    },
+    {
+        "question": "What is the boiling point of water in Celsius?",
+        "options": ["90°C", "100°C", "110°C", "120°C"],
+        "answer": "100°C"
+    },
+    {
+        "question": "Which country has the most time zones?",
+        "options": ["United States", "Russia", "China", "France"],
+        "answer": "France"
+    },
+    {
+        "question": "What is the largest ocean animal?",
+        "options": ["Blue Whale", "Great White Shark", "Giant Squid", "Whale Shark"],
+        "answer": "Blue Whale"
+    },
+    {
+        "question": "Which planet is known for its great red spot?",
+        "options": ["Mars", "Jupiter", "Saturn", "Venus"],
+        "answer": "Jupiter"
+    },
+    {
+        "question": "What is the main language of programming the web?",
+        "options": ["Python", "Java", "HTML", "C#"],
+        "answer": "HTML"
+    },
+    {
+        "question": "Who painted 'Starry Night'?",
+        "options": ["Pablo Picasso", "Vincent van Gogh", "Claude Monet", "Salvador Dali"],
+        "answer": "Vincent van Gogh"
+    },
+    {
+        "question": "What is the fastest land animal?",
+        "options": ["Lion", "Cheetah", "Pronghorn Antelope", "Greyhound"],
+        "answer": "Cheetah"
+    },
+    {
+        "question": "Which country is the largest by area?",
+        "options": ["China", "United States", "Canada", "Russia"],
+        "answer": "Russia"
+    },
+    {
+        "question": "What is the smallest unit of life?",
+        "options": ["Atom", "Cell", "Molecule", "Organelle"],
+        "answer": "Cell"
+    },
+    {
+        "question": "Which musical instrument has 88 keys?",
+        "options": ["Guitar", "Violin", "Piano", "Organ"],
+        "answer": "Piano"
+    },
+    {
+        "question": "What is the capital of Egypt?",
+        "options": ["Alexandria", "Cairo", "Giza", "Luxor"],
+        "answer": "Cairo"
+    },
+    {
+        "question": "Which gas do plants absorb from the atmosphere?",
+        "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "question": "What is the largest species of bear?",
+        "options": ["Grizzly Bear", "Polar Bear", "Black Bear", "Panda Bear"],
+        "answer": "Polar Bear"
+    },
+    {
+        "question": "Which planet is known as the Evening Star?",
+        "options": ["Mars", "Venus", "Jupiter", "Mercury"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the most spoken language in Africa?",
+        "options": ["English", "French", "Arabic", "Swahili"],
+        "answer": "Arabic"
+    },
+    {
+        "question": "Who wrote 'Hamlet'?",
+        "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+        "answer": "William Shakespeare"
+    },
+    {
+        "question": "What is the freezing point of water in Fahrenheit?",
+        "options": ["0°F", "32°F", "100°F", "212°F"],
+        "answer": "32°F"
+    },
+    {
+        "question": "Which country is known as the Emerald Isle?",
+        "options": ["Jamaica", "Ireland", "New Zealand", "Sri Lanka"],
+        "answer": "Ireland"
+    },
+    {
+        "question": "What is the largest snake in the world?",
+        "options": ["Python", "Cobra", "Anaconda", "Boa Constrictor"],
+        "answer": "Anaconda"
+    },
+    {
+        "question": "Which element is liquid at room temperature?",
+        "options": ["Bromine", "Mercury", "Both A and B", "Gallium"],
+        "answer": "Both A and B"
+    },
+    {
+        "question": "What is the capital of China?",
+        "options": ["Shanghai", "Beijing", "Hong Kong", "Guangzhou"],
+        "answer": "Beijing"
+    },
+    {
+        "question": "Which planet has the shortest day?",
+        "options": ["Earth", "Mars", "Jupiter", "Venus"],
+        "answer": "Jupiter"
+    },
+    {
+        "question": "What is the most abundant metal in Earth's crust?",
+        "options": ["Iron", "Aluminum", "Copper", "Calcium"],
+        "answer": "Aluminum"
+    },
+    {
+        "question": "Who discovered gravity?",
+        "options": ["Albert Einstein", "Isaac Newton", "Galileo Galilei", "Nikola Tesla"],
+        "answer": "Isaac Newton"
+    },
+    {
+        "question": "What is the currency of India?",
+        "options": ["Rupee", "Yen", "Won", "Baht"],
+        "answer": "Rupee"
+    },
+    {
+        "question": "Which animal sleeps standing up?",
+        "options": ["Horse", "Elephant", "Giraffe", "All of the above"],
+        "answer": "Horse"
+    },
+    {
+        "question": "What is the largest island in the world?",
+        "options": ["Greenland", "Australia", "Borneo", "Madagascar"],
+        "answer": "Greenland"
+    },
+    {
+        "question": "Which country has the most volcanoes?",
+        "options": ["Indonesia", "Japan", "United States", "Chile"],
+        "answer": "United States"
+    },
+    {
+        "question": "What is the main gas found in the air we breathe?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+        "answer": "Nitrogen"
+    },
+    {
+        "question": "Which planet is known as the 'Red Planet'?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "answer": "Mars"
+    },
+    {
+        "question": "What is the capital of Germany?",
+        "options": ["Munich", "Berlin", "Hamburg", "Frankfurt"],
+        "answer": "Berlin"
+    },
+    {
+        "question": "Which animal is the fastest marine creature?",
+        "options": ["Dolphin", "Sailfish", "Tuna", "Shark"],
+        "answer": "Sailfish"
+    },
+    {
+        "question": "What is the largest type of big cat?",
+        "options": ["Lion", "Tiger", "Jaguar", "Leopard"],
+        "answer": "Tiger"
+    },
+    {
+        "question": "Which country is the smallest in the world?",
+        "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+        "answer": "Vatican City"
+    },
+    {
+        "question": "What is the hardest mineral?",
+        "options": ["Diamond", "Ruby", "Sapphire", "Emerald"],
+        "answer": "Diamond"
+    },
+    {
+        "question": "Which planet has the most moons?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "answer": "Saturn"
+    },
+    {
+        "question": "What is the capital of Brazil?",
+        "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+        "answer": "Brasília"
+    },
+    {
+        "question": "Which animal can live the longest?",
+        "options": ["Elephant", "Tortoise", "Whale", "Parrot"],
+        "answer": "Tortoise"
+    },
+    {
+        "question": "What is the most common blood type?",
+        "options": ["A", "B", "AB", "O"],
+        "answer": "O"
+    },
+    {
+        "question": "Which country has the most islands?",
+        "options": ["Indonesia", "Philippines", "Sweden", "Canada"],
+        "answer": "Sweden"
+    },
+    {
+        "question": "What is the largest dinosaur ever discovered?",
+        "options": ["T-Rex", "Brachiosaurus", "Argentinosaurus", "Spinosaurus"],
+        "answer": "Argentinosaurus"
+    },
+    {
+        "question": "Which planet is the hottest?",
+        "options": ["Mercury", "Venus", "Mars", "Jupiter"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the capital of South Africa?",
+        "options": ["Johannesburg", "Cape Town", "Pretoria", "Durban"],
+        "answer": "Pretoria"
+    },
+    {
+        "question": "Which animal has the largest eyes?",
+        "options": ["Elephant", "Whale", "Giant Squid", "Ostrich"],
+        "answer": "Giant Squid"
+    },
+    {
+        "question": "What is the most consumed beverage in the world?",
+        "options": ["Coffee", "Tea", "Water", "Beer"],
+        "answer": "Water"
+    },
+    {
+        "question": "Which country has the longest coastline?",
+        "options": ["Russia", "Canada", "Indonesia", "United States"],
+        "answer": "Canada"
+    },
+    {
+        "question": "What is the largest volcano in the world?",
+        "options": ["Mount Everest", "Mauna Loa", "Kilauea", "Mount Fuji"],
+        "answer": "Mauna Loa"
+    },
+    {
+        "question": "Which planet has the longest day?",
+        "options": ["Earth", "Mars", "Venus", "Mercury"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the capital of Argentina?",
+        "options": ["Buenos Aires", "Santiago", "Lima", "Montevideo"],
+        "answer": "Buenos Aires"
+    },
+    {
+        "question": "Which animal is the tallest?",
+        "options": ["Elephant", "Giraffe", "Ostrich", "Polar Bear"],
+        "answer": "Giraffe"
+    },
+    {
+        "question": "What is the most common element in the universe?",
+        "options": ["Oxygen", "Carbon", "Hydrogen", "Helium"],
+        "answer": "Hydrogen"
+    },
+    {
+        "question": "Which country has the most lakes?",
+        "options": ["Russia", "Canada", "United States", "Finland"],
+        "answer": "Canada"
+    },
+    {
+        "question": "What is the largest coral reef system?",
+        "options": [
+            "Great Barrier Reef",
+            "Belize Barrier Reef",
+            "New Caledonia Barrier Reef",
+            "Red Sea Coral Reef"
+        ],
+        "answer": "Great Barrier Reef"
+    },
+    {
+        "question": "Which planet has the strongest winds?",
+        "options": ["Earth", "Mars", "Jupiter", "Neptune"],
+        "answer": "Neptune"
+    },
+    {
+        "question": "What is the capital of Mexico?",
+        "options": ["Guadalajara", "Monterrey", "Mexico City", "Puebla"],
+        "answer": "Mexico City"
+    },
+    {
+        "question": "Which animal has the strongest bite?",
+        "options": ["Lion", "Crocodile", "Hippopotamus", "Great White Shark"],
+        "answer": "Crocodile"
+    },
+    {
+        "question": "What is the most common language in South America?",
+        "options": ["English", "Portuguese", "Spanish", "French"],
+        "answer": "Spanish"
+    },
+    {
+        "question": "Which country has the most pyramids?",
+        "options": ["Egypt", "Mexico", "Sudan", "Peru"],
+        "answer": "Sudan"
+    },
+    {
+        "question": "What is the largest lake in the world?",
+        "options": ["Lake Superior", "Lake Victoria", "Caspian Sea", "Lake Baikal"],
+        "answer": "Caspian Sea"
+    },
+    {
+        "question": "Which planet is known as the 'Ice Giant'?",
+        "options": ["Uranus", "Neptune", "Saturn", "Jupiter"],
+        "answer": "Uranus"
+    },
+    {
+        "question": "What is the capital of Russia?",
+        "options": ["St. Petersburg", "Moscow", "Novosibirsk", "Yekaterinburg"],
+        "answer": "Moscow"
+    },
+    {
+        "question": "Which animal can jump the highest?",
+        "options": ["Kangaroo", "Flea", "Grasshopper", "Puma"],
+        "answer": "Flea"
+    },
+    {
+        "question": "What is the most widely used social media platform?",
+        "options": ["YouTube", "Facebook", "Instagram", "TikTok"],
+        "answer": "Facebook"
+    },
+    {
+        "question": "Which country has the most UNESCO World Heritage Sites?",
+        "options": ["China", "Italy", "Spain", "France"],
+        "answer": "Italy"
+    },
+    {
+        "question": "What is the deepest ocean trench?",
+        "options": [
+            "Mariana Trench",
+            "Tonga Trench",
+            "Philippine Trench",
+            "Kermadec Trench"
+        ],
+        "answer": "Mariana Trench"
+    },
+    {
+        "question": "Which planet has the most complex ring system?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "answer": "Saturn"
+    },
+    {
+        "question": "What is the capital of Turkey?",
+        "options": ["Istanbul", "Ankara", "Izmir", "Antalya"],
+        "answer": "Ankara"
+    },
+    {
+        "question": "Which animal has the best hearing?",
+        "options": ["Bat", "Dog", "Dolphin", "Owl"],
+        "answer": "Bat"
+    },
+    {
+        "question": "What is the most spoken native language in the world?",
+        "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
+        "answer": "Mandarin Chinese"
+    },
+    {
+        "question": "Which country has the most borders with other countries?",
+        "options": ["Russia", "China", "Brazil", "Germany"],
+        "answer": "China"
+    },
+    {
+        "question": "What is the largest desert in Asia?",
+        "options": ["Gobi Desert", "Thar Desert", "Karakum Desert", "Arabian Desert"],
+        "answer": "Gobi Desert"
+    },
+    {
+        "question": "Which planet has the most elliptical orbit?",
+        "options": ["Earth", "Mars", "Mercury", "Pluto"],
+        "answer": "Mercury"
+    },
+    {
+        "question": "What is the capital of South Korea?",
+        "options": ["Busan", "Seoul", "Incheon", "Daegu"],
+        "answer": "Seoul"
+    },
+    {
+        "question": "Which animal has the longest lifespan?",
+        "options": ["Elephant", "Tortoise", "Bowhead Whale", "Greenland Shark"],
+        "answer": "Greenland Shark"
+    },
+    {
+        "question": "What is the most common element in Earth's crust?",
+        "options": ["Oxygen", "Silicon", "Aluminum", "Iron"],
+        "answer": "Oxygen"
+    },
+    {
+        "question": "Which country has the most active volcanoes?",
+        "options": ["Indonesia", "Japan", "United States", "Chile"],
+        "answer": "Indonesia"
+    },
+    {
+        "question": "What is the largest bay in the world?",
+        "options": ["Hudson Bay", "Bay of Bengal", "Chesapeake Bay", "Gulf of Mexico"],
+        "answer": "Bay of Bengal"
+    },
+    {
+        "question": "Which planet is the brightest in the night sky?",
+        "options": ["Mars", "Venus", "Jupiter", "Saturn"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the capital of Thailand?",
+        "options": ["Phuket", "Chiang Mai", "Bangkok", "Pattaya"],
+        "answer": "Bangkok"
+    },
+    {
+        "question": "Which animal has the most powerful venom?",
+        "options": ["Black Mamba", "Box Jellyfish", "King Cobra", "Stonefish"],
+        "answer": "Box Jellyfish"
+    },
+    {
+        "question": "What is the most widely practiced religion?",
+        "options": ["Christianity", "Islam", "Hinduism", "Buddhism"],
+        "answer": "Christianity"
+    },
+    {
+        "question": "Which country has the most rivers?",
+        "options": ["Russia", "Brazil", "United States", "China"],
+        "answer": "Russia"
+    },
+    {
+        "question": "What is the largest peninsula in the world?",
+        "options": [
+            "Arabian Peninsula",
+            "Indian Peninsula",
+            "Alaska Peninsula",
+            "Scandinavian Peninsula"
+        ],
+        "answer": "Arabian Peninsula"
+    },
+    {
+        "question": "Which planet has the shortest year?",
+        "options": ["Earth", "Mars", "Mercury", "Venus"],
+        "answer": "Mercury"
+    },
+    {
+        "question": "What is the capital of Vietnam?",
+        "options": ["Ho Chi Minh City", "Hanoi", "Da Nang", "Hai Phong"],
+        "answer": "Hanoi"
+    },
+    {
+        "question": "Which animal has the largest brain?",
+        "options": ["Elephant", "Whale", "Human", "Dolphin"],
+        "answer": "Whale"
+    },
+    {
+        "question": "What is the most common gas in the universe?",
+        "options": ["Oxygen", "Hydrogen", "Helium", "Nitrogen"],
+        "answer": "Hydrogen"
+    },
+    {
+        "question": "Which country has the most mountains?",
+        "options": ["Nepal", "Bhutan", "China", "United States"],
+        "answer": "China"
+    },
+    {
+        "question": "What is the largest waterfall in the world?",
+        "options": [
+            "Niagara Falls",
+            "Victoria Falls",
+            "Angel Falls",
+            "Iguazu Falls"
+        ],
+        "answer": "Angel Falls"
+    },
+    {
+        "question": "Which planet has the most extreme seasons?",
+        "options": ["Earth", "Mars", "Uranus", "Neptune"],
+        "answer": "Uranus"
+    },
+    {
+        "question": "What is the capital of Pakistan?",
+        "options": ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+        "answer": "Islamabad"
+    },
+    {
+        "question": "Which animal can run the fastest?",
+        "options": ["Cheetah", "Pronghorn Antelope", "Lion", "Horse"],
+        "answer": "Cheetah"
+    },
+    {
+        "question": "What is the most common mineral on Earth?",
+        "options": ["Quartz", "Feldspar", "Mica", "Calcite"],
+        "answer": "Feldspar"
+    },
+    {
+        "question": "Which country has the most deserts?",
+        "options": ["Australia", "China", "United States", "Saudi Arabia"],
+        "answer": "China"
+    },
+    {
+        "question": "What is the largest sea in the world?",
+        "options": [
+            "Mediterranean Sea",
+            "Caribbean Sea",
+            "South China Sea",
+            "Philippine Sea"
+        ],
+        "answer": "Philippine Sea"
+    },
+    {
+        "question": "Which planet has the most volcanic activity?",
+        "options": ["Earth", "Mars", "Venus", "Io (moon of Jupiter)"],
+        "answer": "Io (moon of Jupiter)"
+    },
+    {
+        "question": "What is the capital of Nigeria?",
+        "options": ["Lagos", "Abuja", "Kano", "Ibadan"],
+        "answer": "Abuja"
+    },
+    {
+        "question": "Which animal has the best sense of smell?",
+        "options": ["Dog", "Bear", "Shark", "Elephant"],
+        "answer": "Bear"
+    },
+    {
+        "question": "What is the most abundant gas in Earth's atmosphere?",
+        "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+        "answer": "Nitrogen"
+    },
+    {
+        "question": "Which country has the most islands in the world?",
+        "options": ["Indonesia", "Philippines", "Sweden", "Norway"],
+        "answer": "Sweden"
+    },
+    {
+        "question": "What is the largest glacier in the world?",
+        "options": [
+            "Lambert Glacier",
+            "Petermann Glacier",
+            "Siachen Glacier",
+            "Biafo Glacier"
+        ],
+        "answer": "Lambert Glacier"
+    },
+    {
+        "question": "Which planet has the most moons in our solar system?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "answer": "Saturn"
+    },
+    {
+        "question": "What is the capital of Kenya?",
+        "options": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+        "answer": "Nairobi"
+    },
+    {
+        "question": "Which animal has the longest migration?",
+        "options": ["Monarch Butterfly", "Arctic Tern", "Gray Whale", "Caribou"],
+        "answer": "Arctic Tern"
+    },
+    {
+        "question": "What is the most common rock on Earth's surface?",
+        "options": ["Granite", "Basalt", "Sandstone", "Limestone"],
+        "answer": "Basalt"
+    },
+    {
+        "question": "Which country has the most coastline in Africa?",
+        "options": ["South Africa", "Madagascar", "Somalia", "Egypt"],
+        "answer": "Madagascar"
+    },
+    {
+        "question": "What is the largest canyon in the world?",
+        "options": [
+            "Grand Canyon",
+            "Fish River Canyon",
+            "Copper Canyon",
+            "Yarlung Tsangpo Grand Canyon"
+        ],
+        "answer": "Yarlung Tsangpo Grand Canyon"
+    },
+    {
+        "question": "Which planet has the fastest rotation?",
+        "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+        "answer": "Jupiter"
+    },
+    {
+        "question": "What is the capital of Peru?",
+        "options": ["Lima", "Cusco", "Arequipa", "Trujillo"],
+        "answer": "Lima"
+    },
+    {
+        "question": "Which animal has the strongest immune system?",
+        "options": ["Shark", "Crocodile", "Cockroach", "Bat"],
+        "answer": "Shark"
+    },
+    {
+        "question": "What is the most common element in the human body?",
+        "options": ["Carbon", "Oxygen", "Hydrogen", "Nitrogen"],
+        "answer": "Oxygen"
+    },
+    {
+        "question": "Which country has the most natural lakes?",
+        "options": ["Russia", "Canada", "United States", "Finland"],
+        "answer": "Canada"
+    },
+    {
+        "question": "What is the largest salt flat in the world?",
+        "options": [
+            "Salar de Uyuni",
+            "Bonneville Salt Flats",
+            "Etosha Pan",
+            "Makgadikgadi Pan"
+        ],
+        "answer": "Salar de Uyuni"
+    },
+    {
+        "question": "Which planet has the most Earth-like day length?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "answer": "Mars"
+    },
+    {
+        "question": "What is the capital of Colombia?",
+        "options": ["Medellín", "Bogotá", "Cali", "Barranquilla"],
+        "answer": "Bogotá"
+    },
+    {
+        "question": "Which animal has the most complex social structure?",
+        "options": ["Ants", "Bees", "Dolphins", "Elephants"],
+        "answer": "Ants"
+    },
+    {
+        "question": "What is the most common compound on Earth?",
+        "options": ["Water", "Carbon Dioxide", "Silicon Dioxide", "Salt"],
+        "answer": "Water"
+    },
+    {
+        "question": "Which country has the most volcanic islands?",
+        "options": ["Indonesia", "Japan", "Philippines", "Iceland"],
+        "answer": "Indonesia"
+    },
+    {
+        "question": "What is the largest delta in the world?",
+        "options": [
+            "Nile Delta",
+            "Ganges-Brahmaputra Delta",
+            "Mississippi Delta",
+            "Mekong Delta"
+        ],
+        "answer": "Ganges-Brahmaputra Delta"
+    },
+    {
+        "question": "Which planet has the most similar size to Earth?",
+        "options": ["Mars", "Venus", "Mercury", "Pluto"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the capital of Malaysia?",
+        "options": ["Kuala Lumpur", "Putrajaya", "Penang", "Johor Bahru"],
+        "answer": "Kuala Lumpur"
+    },
+    {
+        "question": "Which animal has the best vision?",
+        "options": ["Eagle", "Mantis Shrimp", "Owl", "Cat"],
+        "answer": "Mantis Shrimp"
+    },
+    {
+        "question": "What is the most common metal on Earth?",
+        "options": ["Iron", "Aluminum", "Copper", "Calcium"],
+        "answer": "Aluminum"
+    },
+    {
+        "question": "Which country has the most glaciers?",
+        "options": ["Antarctica", "Canada", "Russia", "Greenland"],
+        "answer": "Antarctica"
+    },
+    {
+        "question": "What is the largest cave system in the world?",
+        "options": [
+            "Mammoth Cave",
+            "Son Doong Cave",
+            "Sistema Sac Actun",
+            "Lechuguilla Cave"
+        ],
+        "answer": "Mammoth Cave"
+    },
+    {
+        "question": "Which planet has the most similar atmosphere to Earth?",
+        "options": ["Mars", "Venus", "Titan (moon of Saturn)", "Europa (moon of Jupiter)"],
+        "answer": "Titan (moon of Saturn)"
+    },
+    {
+        "question": "What is the capital of Chile?",
+        "options": ["Santiago", "Valparaíso", "Concepción", "La Serena"],
+        "answer": "Santiago"
+    },
+    {
+        "question": "Which animal has the most powerful legs?",
+        "options": ["Kangaroo", "Flea", "Grasshopper", "Puma"],
+        "answer": "Kangaroo"
+    },
+    {
+        "question": "What is the most common isotope of carbon?",
+        "options": ["Carbon-12", "Carbon-13", "Carbon-14", "Carbon-11"],
+        "answer": "Carbon-12"
+    },
+    {
+        "question": "Which country has the most UNESCO Intangible Cultural Heritage elements?",
+        "options": ["China", "India", "Japan", "France"],
+        "answer": "China"
+    },
+    {
+        "question": "What is the largest cave chamber in the world?",
+        "options": [
+            "Sarawak Chamber",
+            "Mammoth Cave",
+            "Son Doong Cave",
+            "Lechuguilla Cave"
+        ],
+        "answer": "Sarawak Chamber"
+    },
+    {
+        "question": "Which planet has the most similar gravity to Earth?",
+        "options": ["Mars", "Venus", "Mercury", "Pluto"],
+        "answer": "Venus"
+    },
+    {
+        "question": "What is the capital of Saudi Arabia?",
+        "options": ["Jeddah", "Mecca", "Riyadh", "Dammam"],
+        "answer": "Riyadh"
+    }
+]
